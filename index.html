@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ÉDUCATION NOUVELLE — Apprendre le français et les sciences du langage</title>
+<meta name="description" content="Cours de grammaire, conjugaison, orthographe, vocabulaire, expression écrite et linguistique, avec exercices interactifs corrigés et évaluations gratuites.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@400;700;900&family=Poppins:wght@500;600&display=swap">
+<style>
+:root{--bg:#F5F7FA;--card:#fff;--ink:#14263a;--mu:#51657a;--head:#123B5D;--sec:#16A6A0;--gold:#F2B84B;--line:#dce4ec;--link:#123B5D;--okc:#0d7a5f;--koc:#b3261e;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1b2a;--card:#132a40;--ink:#e8eef4;--mu:#a3b6c8;--line:#274560;--link:#8cc4ee;--okc:#4fd1a5;--koc:#ff8a80;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c1b2a;--card:#132a40;--ink:#e8eef4;--mu:#a3b6c8;--line:#274560;--link:#8cc4ee;--okc:#4fd1a5;--koc:#ff8a80;color-scheme:dark}
+html{scroll-padding-top:calc(70px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--head);z-index:30}
+h1,h2,h3{font-family:Merriweather,Georgia,"Times New Roman",serif;font-weight:700;line-height:1.3;margin:.5em 0 .4em}
+h1{font-size:clamp(1.6rem,4.6vw,2.4rem);font-weight:900;letter-spacing:-.01em}h2{font-size:1.4rem}h3{font-size:1.05rem}
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;color:#000;padding:8px;z-index:99}
+.wrap{max-width:1080px;margin:auto;padding:0 16px}.pg{padding-top:24px;padding-bottom:40px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--head);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:58px;flex-wrap:wrap}
+.brand{font:700 1.05rem/1.2 Merriweather,Georgia,serif;color:#fff;text-decoration:none;letter-spacing:.03em}.brand b{color:var(--gold)}
+nav{display:flex;gap:4px}nav a{color:#dbe7f2;text-decoration:none;padding:8px 12px;border-radius:8px;font:500 .9rem/1.2 Poppins,"Segoe UI",system-ui,sans-serif}
+nav a:hover,nav a[aria-current]{background:rgba(255,255,255,.14);color:#fff}
+#bg{display:none;background:none;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:8px;padding:6px 12px;font:500 .9rem Poppins,system-ui,sans-serif}
+@media(max-width:760px){#bg{display:block}nav{display:none;width:100%;flex-direction:column;padding-bottom:10px}nav.open{display:flex}}
+.hero{background:linear-gradient(135deg,var(--head),#1b6a86);color:#fff;padding:52px 0}
+.hero p{max-width:600px;color:#dbe7f2;font-size:1.1rem}.hero h1 span{color:var(--gold)}
+.btn{display:inline-block;background:var(--head);color:#fff;border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:10px 18px;font:500 .92rem/1.2 Poppins,"Segoe UI",system-ui,sans-serif;cursor:pointer;text-decoration:none}
+.btn.gold{background:var(--gold);color:#123B5D;border:0}.btn.ghost{background:transparent;color:var(--link);border:1px solid var(--line)}
+.btn[disabled]{opacity:.5;cursor:default}
+.stats{display:flex;gap:28px;margin-top:26px;flex-wrap:wrap}.stats b{display:block;font:900 1.7rem Merriweather,Georgia,serif;color:var(--gold)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:left;font:inherit;color:inherit;width:100%;cursor:pointer;display:block}
+.card:hover{border-color:var(--sec);box-shadow:0 4px 14px rgba(18,59,93,.12)}
+.ic{display:inline-flex;width:38px;height:38px;border-radius:10px;background:rgba(22,166,160,.15);color:var(--link);align-items:center;justify-content:center;font:600 1rem Poppins,system-ui,sans-serif;margin-right:8px}
+.tag{display:inline-block;font-size:.78rem;font-weight:700;color:var(--link);background:rgba(242,184,75,.28);padding:2px 10px;border-radius:99px}
+.mu{color:var(--mu);font-size:.92rem;margin:.2em 0}
+section.s{margin-top:38px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:6px 14px;font:500 .85rem Poppins,system-ui,sans-serif;cursor:pointer}.chip[aria-pressed=true]{background:var(--sec);border-color:var(--sec);color:#fff}
+.lesson{max-width:760px}.lesson .ex{background:rgba(242,184,75,.16);border-left:4px solid var(--gold);padding:10px 14px;border-radius:6px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0}.qn{margin:0;font-size:.8rem;font-weight:700;color:var(--sec);text-transform:uppercase}
+.opt{display:block;padding:10px 12px;border:1px solid var(--line);border-radius:10px;margin:6px 0;cursor:pointer}.opt:has(input:checked){border-color:var(--sec);background:rgba(22,166,160,.12)}
+input.fill,input.wide,textarea{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:inherit}
+input.fill{width:11ch;margin:0 4px}input.wide,textarea{width:100%}
+.fb{margin-top:8px;font-size:.95rem}.ok{color:var(--okc)}.ko{color:var(--koc)}
+.bar{margin:18px 0}.res{background:var(--card);border:2px solid var(--gold);border-radius:14px;padding:18px;text-align:center}.res .sc{font:900 2.2rem Merriweather,Georgia,serif;color:var(--link)}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}summary{cursor:pointer;font-weight:700}
+.tag,.qn{font-family:Poppins,"Segoe UI",system-ui,sans-serif;letter-spacing:.03em}.mu{line-height:1.5}.hero h1{line-height:1.25}.hero p{line-height:1.7}.card h3{margin:.55em 0 .2em}.lesson{font-size:1.06rem;line-height:1.85}.lesson h1{font-size:clamp(1.5rem,4.2vw,2.1rem);margin-top:.3em}.lesson h2{font-size:1.25rem;margin:2em 0 .6em;padding-bottom:.35em;border-bottom:2px solid var(--gold)}.lesson li{margin:.35em 0}.lesson p,.lesson li{max-width:68ch}
+footer{background:var(--head);color:#cfdeea;text-align:center;padding:22px 16px;margin-top:40px;font-size:.9rem}
+</style>
+</head>
+<body>
+<a class="skip" href="#m">Aller au contenu</a>
+<header><div class="wrap">
+<a class="brand" href="#accueil">ÉDUCATION <b>NOUVELLE</b></a>
+<button id="bg" aria-expanded="false" aria-controls="nv">Menu</button>
+<nav id="nv" aria-label="Navigation principale">
+<a href="#accueil">Accueil</a><a href="#cours">Cours</a><a href="#exercices">Exercices</a><a href="#evaluations">Évaluations</a><a href="#linguistique">Linguistique</a><a href="#apropos">À propos</a>
+</nav></div></header>
+<main id="m"></main>
+<footer>© 2026 ÉDUCATION NOUVELLE — Apprendre le français, simplement et sérieusement.</footer>
+<script>
+const $=(s,e=document)=>e.querySelector(s),M=$("#m"),shuf=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+const D={gram:"Grammaire",conj:"Conjugaison",orth:"Orthographe",voc:"Vocabulaire",exp:"Expression écrite",ling:"Linguistique"};
+const I={gram:"Aa",conj:"Ve",orth:"Ée",voc:"Ab",exp:"✎",ling:"φ"};
+const Q=(d,q,o,a,e)=>({k:"qcm",d,q,o,a,e}),T=(d,t,a,e)=>({k:"trous",d,t,a:[].concat(a),e}),X=(q,a,e)=>({k:"tr",d:"gram",q,a:[].concat(a),e}),Di=(t,e)=>({k:"dic",d:"orth",t,e});
+const ALL=[
+Q("gram","Quelle est la nature du mot « vite » dans « Il court vite » ?",["Adjectif","Adverbe","Nom","Préposition"],1,"« Vite » modifie le verbe « court » et reste invariable : c’est un adverbe."),
+Q("gram","Dans « Léa mange une pomme », « une pomme » est…",["COD","Sujet","COI","Attribut"],0,"Il répond à la question « mange quoi ? », sans préposition : complément d’objet direct."),
+Q("gram","Quelle phrase contient une proposition subordonnée relative ?",["Je pense qu’il viendra.","Le livre que tu lis est passionnant.","Quand il pleut, je reste.","Il part parce qu’il est fatigué."],1,"« que tu lis » complète le nom « livre » et commence par le pronom relatif « que »."),
+Q("gram","Dans « Elle est joyeuse », « joyeuse » est…",["Attribut du sujet","Épithète","COD","Complément circonstanciel"],0,"Il suit le verbe d’état « être » et qualifie le sujet : attribut du sujet."),
+Q("conj","Quel est le passé simple de « il chante » ?",["Il chantait","Il a chanté","Il chanta","Il chantât"],2,"3e personne du singulier, 1er groupe : -a. « Chantait » est l’imparfait, « chantât » le subjonctif imparfait."),
+Q("conj","Quel mode exprime le souhait, le doute ou l’incertitude ?",["Indicatif","Impératif","Participe","Subjonctif"],3,"Le subjonctif présente l’action comme envisagée, non comme certaine."),
+Q("conj","« Si j’avais le temps, je ___ plus souvent. » Quelle forme convient ?",["voyagerai","voyageais","voyagerais","voyagerait"],2,"Après « si + imparfait », on emploie le conditionnel présent : « je voyagerais »."),
+Q("orth","Quelle phrase est correcte ?",["Ils ont manger.","Ils ont mangé.","Ils ont mangez.","Ils on mangé."],1,"Auxiliaire avoir + participe passé en -é ; « ont » (verbe avoir) s’écrit avec un t."),
+Q("orth","Quel est le pluriel de « cheval » ?",["chevals","chevales","chevaux","chevaus"],2,"Les noms en -al font leur pluriel en -aux (sauf bal, festival, carnaval…)."),
+Q("orth","Quel mot est correctement orthographié ?",["dévelopement","développement","devellopement","développment"],1,"« développer » prend deux p, et le suffixe -ement s’ajoute au radical."),
+Q("voc","Quel est le synonyme de « éphémère » ?",["Durable","Passager","Éternel","Solide"],1,"Éphémère : qui ne dure pas, donc passager."),
+Q("voc","Quel est l’antonyme de « prodigue » ?",["Généreux","Riche","Dépensier","Avare"],3,"Prodigue : qui dépense sans compter. Son contraire est « avare »."),
+Q("voc","« Il a commis une ___ au code de la route. » Quel paronyme choisir ?",["infraction","infection","inflexion","infusion"],0,"Une infraction est une violation de la loi ; ne la confondez pas avec « infection »."),
+Q("voc","« Avoir le cafard » signifie…",["Avoir faim","Avoir peur","Être pressé","Être triste"],3,"Expression imagée : avoir des idées noires, être mélancolique."),
+Q("exp","Quel connecteur introduit une opposition ?",["En effet","Cependant","Ainsi","Donc"],1,"« Cependant » marque l’opposition ; « en effet » explique, « ainsi » et « donc » concluent."),
+Q("exp","Quel est le rôle de l’introduction d’une dissertation ?",["Donner des exemples","Citer des auteurs","Amener le sujet, le poser et annoncer le plan","Résumer la conclusion"],2,"Elle comporte l’amorce, la problématique et l’annonce du plan."),
+Q("ling","Quelle branche étudie les sons de la parole dans leur réalité physique ?",["Phonologie","Phonétique","Morphologie","Sémantique"],1,"La phonétique décrit production et perception ; la phonologie étudie leur fonction distinctive."),
+Q("ling","Le morphème est…",["La plus petite unité porteuse de sens","Le plus petit son distinctif","Une phrase minimale","Un mot toujours autonome"],0,"Dans « chanteur », « chant » et « -eur » sont deux morphèmes."),
+Q("ling","Qui a posé les bases de la linguistique moderne dans le Cours de linguistique générale ?",["Chomsky","Saussure","Benveniste","Jakobson"],1,"Ferdinand de Saussure (cours publié en 1916) distingue langue et parole, signifiant et signifié."),
+Q("ling","Dans « Peux-tu fermer la fenêtre ? », l’acte de langage réalisé est…",["Une affirmation","Une promesse","Une demande polie","Une question sur ses capacités"],2,"En pragmatique, c’est un acte indirect : la forme interrogative sert à demander."),
+Q("ling","Chez Saussure, le signifiant est…",["Le concept","L’image acoustique","Le référent","Le contexte"],1,"Le signe = signifiant (forme sonore) + signifié (concept)."),
+T("conj","Il faut que tu ___ (venir) demain.","viennes","Après « il faut que », on emploie le subjonctif présent : que tu viennes."),
+T("conj","Hier, nous ___ (finir, passé composé) le travail à midi.","avons fini","Auxiliaire avoir au présent + participe passé « fini »."),
+T("conj","Si j’étais riche, je ___ (voyager) beaucoup.","voyagerais","« Si + imparfait » appelle le conditionnel présent."),
+T("conj","Elles ___ (prendre, présent) le train à huit heures.","prennent","Prendre, 3e groupe : elles prennent."),
+T("conj","Demain, il ___ (pleuvoir, futur).","pleuvra","Futur simple de « pleuvoir » : il pleuvra."),
+T("orth","Léa ___ un chat.","a","« a » = avait (verbe avoir)."),
+T("orth","Nous allons ___ Rome.","à","« à » est une préposition, on ne peut pas le remplacer par « avait »."),
+T("orth","Mes cousins ___ gagné le match.","ont","« ont » = avaient."),
+T("orth","___ dit que l’hiver sera froid.","on","« on » = il, quelqu’un ; on peut le remplacer par « il »."),
+T("orth","Marie ___ Paul sont partis.","et","« et » = et puis ; il ne peut pas être remplacé par « était »."),
+T("orth","Elle ___ très gentille.","est","« est » = était."),
+T("orth","Les fleurs que j’ai ___ (cueillir) sont belles.","cueillies","COD « que » (= les fleurs) placé avant avoir : accord au féminin pluriel."),
+T("orth","Elle s’est ___ (laver) les mains.","lavé","Le COD « les mains » est après le verbe : le participe reste invariable."),
+X("Mets au pluriel : « Le cheval blanc galope. »","les chevaux blancs galopent.","Cheval → chevaux, blanc → blancs, et le verbe s’accorde : galopent."),
+X("Mets à la voix passive : « Le chat mange la souris. »","la souris est mangée par le chat.","Le COD devient sujet ; le verbe passe à être + participe passé accordé ; l’ancien sujet devient complément d’agent."),
+X("Transforme à la forme négative : « Il a compris la leçon. »","il n’a pas compris la leçon.","La négation entoure l’auxiliaire : ne … pas."),
+X("Passe au discours indirect : Il dit : « J’ai faim. »","il dit qu’il a faim.","On ajoute « que » et on adapte la personne : j’ → il."),
+X("Mets à l’imparfait : « Nous partons tôt. »","nous partions tôt.","Radical de la 1re personne du pluriel (nous part-) + terminaison -ions."),
+Di("Les enfants sont rentrés tard, fatigués mais heureux.","« rentrés » s’accorde avec « Les enfants » (être + sujet masculin pluriel) ; « fatigués » et « heureux » s’accordent aussi."),
+Di("Elle a mangé les pommes que sa sœur avait cueillies.","« mangé » est invariable (COD après le verbe) ; « cueillies » s’accorde avec le COD « que » (= les pommes), placé avant.")
+];
+const C=[
+{id:"nature",d:"gram",t:"La nature des mots",niv:"Débutant",min:6,h:`<p>Chaque mot appartient à une <b>classe grammaticale</b> (sa nature).</p><ul><li><b>Variables</b> : nom, déterminant, adjectif, pronom, verbe.</li><li><b>Invariables</b> : adverbe, préposition, conjonction, interjection.</li></ul><p class="ex">« Le petit chat dort <u>calmement</u>. » → <i>le</i> déterminant, <i>petit</i> adjectif, <i>chat</i> nom, <i>dort</i> verbe, <i>calmement</i> adverbe.</p><p><b>Astuce.</b> Un mot peut changer de nature : « un <i>bon</i> repas » (adjectif) / « il sent <i>bon</i> » (adverbe). Observez son rôle dans la phrase.</p>`},
+{id:"fonctions",d:"gram",t:"Les fonctions : sujet, COD, COI",niv:"Intermédiaire",min:8,h:`<p>La fonction indique le rôle d’un mot ou d’un groupe de mots dans la phrase.</p><ul><li><b>Sujet</b> : « Qui est-ce qui… ? »</li><li><b>COD</b> : complète le verbe sans préposition (« mange quoi ? »).</li><li><b>COI</b> : complète le verbe avec une préposition (« parle à qui ? »).</li><li><b>Attribut du sujet</b> : après un verbe d’état (être, sembler, paraître).</li><li><b>Complément circonstanciel</b> : lieu, temps, cause, manière ; il est déplaçable et supprimable.</li></ul><p class="ex">« Hier, Léa a offert un livre à son frère. » → <i>Hier</i> CC de temps, <i>Léa</i> sujet, <i>un livre</i> COD, <i>à son frère</i> COS.</p>`},
+{id:"present",d:"conj",t:"Le présent de l’indicatif",niv:"Débutant",min:7,h:`<p>Les terminaisons dépendent du groupe du verbe.</p><ul><li><b>1er groupe</b> (-er) : -e, -es, -e, -ons, -ez, -ent.</li><li><b>2e groupe</b> (-ir, -issons) : -is, -is, -it, -issons, -issez, -issent.</li><li><b>3e groupe</b> : verbes irréguliers à apprendre.</li></ul><p class="ex">être : je suis, tu es, il est, nous sommes, vous êtes, ils sont.<br>aller : je vais, tu vas, il va, nous allons, vous allez, ils vont.</p><p><b>Valeurs</b> : action en cours, vérité générale, habitude, futur proche.</p>`},
+{id:"pc",d:"conj",t:"Le passé composé et l’accord du participe passé",niv:"Intermédiaire",min:9,h:`<p>Il se forme avec l’auxiliaire <i>avoir</i> ou <i>être</i> au présent, plus le participe passé.</p><ul><li><b>Être</b> (mouvement, verbes pronominaux…) : accord avec le sujet.</li><li><b>Avoir</b> : accord avec le COD <u>seulement s’il est placé avant</u> le verbe.</li></ul><p class="ex">Elle est partie. — Il a écrit des lettres. — Les lettres qu’il a écrites.</p>`},
+{id:"homophones",d:"orth",t:"Homophones : a/à, et/est, on/ont, son/sont",niv:"Débutant",min:5,h:`<ul><li><b>a / à</b> : « a » = avait ; « à » est une préposition.</li><li><b>et / est</b> : « est » = était ; « et » = et puis.</li><li><b>on / ont</b> : « ont » = avaient ; « on » = il.</li><li><b>son / sont</b> : « sont » = étaient ; « son » = mon, ton.</li></ul><p class="ex">Il a faim et il est pressé. — Ils ont de la chance. — On va à la plage.</p><p><b>Astuce</b> : remplacez par l’imparfait ou par un autre déterminant pour tester.</p>`},
+{id:"pluriel",d:"orth",t:"Le pluriel des noms",niv:"Débutant",min:6,h:`<ul><li>Règle générale : + <b>s</b>.</li><li>-s, -x, -z : invariables (un pays → des pays).</li><li>-al → -aux (cheval → chevaux), sauf bal, carnaval, festival, récital.</li><li>-eau, -eu, -au → + x (bateau, jeu), sauf landau, bleu, pneu.</li><li>-ou → + s, sauf bijou, caillou, chou, genou, hibou, joujou, pou (+ x).</li></ul>`},
+{id:"lexique",d:"voc",t:"Synonymes, antonymes et paronymes",niv:"Débutant",min:5,h:`<ul><li><b>Synonymes</b> : sens proches (rapide / vif), jamais parfaitement identiques : attention au registre.</li><li><b>Antonymes</b> : sens contraires (avare / généreux).</li><li><b>Paronymes</b> : formes proches, sens différents (infraction / infection ; éminent / imminent).</li><li><b>Sens propre / figuré</b> : « avoir le cafard » = être triste.</li></ul>`},
+{id:"argu",d:"exp",t:"Construire un paragraphe argumentatif",niv:"Intermédiaire",min:8,h:`<ol><li><b>Thèse</b> : l’idée défendue.</li><li><b>Argument</b> : la raison qui la soutient.</li><li><b>Exemple</b> : un fait précis, une citation.</li><li><b>Conclusion partielle</b> : retour à la thèse.</li></ol><p>Les connecteurs (d’abord, de plus, cependant, en effet, donc) guident le lecteur.</p><p class="ex">« Lire développe l’esprit critique. En effet, un texte oblige à comparer des points de vue. Ainsi, un lecteur régulier apprend à nuancer. »</p>`},
+{id:"saussure",d:"ling",t:"Le signe linguistique selon Saussure",niv:"Avancé",min:8,h:`<p>Pour Ferdinand de Saussure, le <b>signe linguistique</b> unit deux faces indissociables : le <b>signifiant</b> (image acoustique) et le <b>signifié</b> (concept).</p><ul><li><b>Arbitraire</b> : aucun lien naturel entre « arbre » et l’idée d’arbre.</li><li><b>Linéarité</b> : le signifiant se déroule dans le temps.</li><li><b>Langue / parole</b> : système social / usage individuel.</li></ul>`}
+];
+const V=(q,a,e)=>({k:"vf",l:"Vrai ou faux",q,a:a?1:0,e}),Qz=(q,o,a,e)=>({k:"qcm",l:"QCM",q,o,a,e}),Cp=(q,a,e)=>({k:"tr",l:"Compréhension",q,a:[].concat(a),e}),Pr=(t,a,e)=>({k:"trous",l:"Exercice pratique",t,a:[].concat(a),e});
+const LX={
+nature:{i:"Les mots ne jouent pas tous le même rôle : certains désignent, d’autres relient ou modifient. La nature (ou classe grammaticale) d’un mot permet de comprendre son fonctionnement et de l’accorder correctement. L’identifier est la base de toute analyse grammaticale.",c:"Il existe neuf classes : cinq variables (nom, déterminant, adjectif, pronom, verbe) et quatre invariables (adverbe, préposition, conjonction, interjection). Un même mot peut changer de nature selon son emploi.",q:[Cp("Combien de classes grammaticales distingue-t-on dans cette leçon ?",["9","neuf"],"Cinq variables + quatre invariables = neuf."),Qz("Quelle est la nature de « lentement » ?",["Adjectif","Adverbe","Nom","Pronom"],1,"Il modifie un verbe et reste invariable : c’est un adverbe."),V("Une préposition varie en genre et en nombre.",0,"Faux : la préposition est invariable."),Pr("Dans « Le chat dort », la nature de « Le » est : ___",["déterminant","un déterminant","article défini"],"« Le » accompagne le nom « chat » : c’est un déterminant (article défini).")]},
+fonctions:{i:"Une phrase n’est pas une simple suite de mots : chaque groupe y joue un rôle précis. La fonction grammaticale décrit ce rôle. Elle explique les accords et aide à construire des phrases correctes.",c:"Le sujet fait l’action ; le COD et le COI complètent le verbe (sans ou avec préposition) ; l’attribut suit un verbe d’état ; le complément circonstanciel donne le contexte. Pour trouver une fonction, posez la question adaptée.",q:[Cp("Quel mot interrogatif (qui ou quoi) permet de trouver le COD après le verbe ? Répondez par l’un des deux : qui / quoi.",["quoi","qui"],"On pose « verbe + qui ? » ou « verbe + quoi ? » ; il n’y a pas de préposition."),Qz("Dans « Il parle à son frère », « à son frère » est…",["COD","COI","Sujet","Attribut"],1,"« Parler » se construit avec la préposition à : c’est un COI."),V("Un complément circonstanciel peut généralement être supprimé.",1,"Vrai : il apporte une précision (lieu, temps, cause…) sans être indispensable."),Pr("« Marie semble fatiguée. » Fonction de « fatiguée » : ___",["attribut du sujet","attribut"],"« Sembler » est un verbe d’état : « fatiguée » est attribut du sujet.")]},
+present:{i:"Le présent de l’indicatif est le temps le plus employé en français. Il situe l’action au moment où l’on parle, mais aussi dans bien d’autres situations. Le maîtriser est indispensable pour apprendre les autres temps.",c:"Les terminaisons dépendent du groupe : -e, -es, -e, -ons, -ez, -ent au 1er groupe ; -is, -is, -it, -issons… au 2e ; les verbes du 3e groupe sont à mémoriser. Valeurs : action en cours, vérité générale, habitude, futur proche.",q:[Cp("Quelle est la terminaison de « tu » au présent pour un verbe du 1er groupe ?",["es","-es"],"Au 1er groupe : tu chantes."),Qz("Conjuguez « finir » avec « nous » au présent :",["nous finons","nous finissons","nous finirons","nous finissions"],1,"2e groupe : -issons."),V("« Ils vont » est la forme d’« aller » à la 3e personne du pluriel.",1,"Vrai : aller, ils vont."),Pr("Ils ___ (être, présent) en retard.",["sont"],"Être au présent : ils sont.")]},
+pc:{i:"Le passé composé exprime une action achevée, vue depuis le présent. Sa formation, et surtout l’accord de son participe passé, constitue l’une des grandes difficultés de l’orthographe française.",c:"On emploie l’auxiliaire avoir ou être, suivi du participe passé. Avec être, le participe s’accorde avec le sujet ; avec avoir, il s’accorde avec le COD seulement s’il est placé avant le verbe.",q:[Cp("Avec quel auxiliaire le participe passé s’accorde-t-il avec le sujet (verbes de mouvement) ?",["être","etre"],"Avec être : elle est partie."),Qz("Quelle phrase est correcte ?",["Elle est parti.","Elle est partie.","Elle a partie.","Elle est partis."],1,"Avec être, le participe s’accorde avec le sujet féminin singulier."),V("Avec avoir, le participe s’accorde avec un COD placé après le verbe.",0,"Faux : l’accord se fait seulement si le COD est placé avant le verbe."),Pr("Les photos qu’il a ___ (prendre) sont belles.",["prises"],"Le COD « que » (= les photos) est avant le verbe : accord au féminin pluriel.")]},
+homophones:{i:"Certains mots se prononcent de la même façon mais s’écrivent différemment : ce sont des homophones. Les confondre est l’une des fautes les plus fréquentes à l’écrit.",c:"On distingue les homophones par un test de remplacement : a/à (avait), est/et (était), ont/on (avaient / il), sont/son (étaient / mon). Appliquez-le avant d’écrire.",q:[Cp("Par quel mot remplace-t-on « est » pour le tester ?",["était","etait"],"« Est » peut être remplacé par « était »."),Qz("« Ils ___ peur. » Quelle forme choisir ?",["on","ont","ons","ont"],1,"« Ont » = avaient (verbe avoir)."),V("« à » peut être remplacé par « avait ».",0,"Faux : c’est « a » (verbe avoir) qui se remplace par « avait »."),Pr("Paul ___ sa sœur sont partis. (et / est)",["et"],"« Et » = et puis ; on ne peut pas le remplacer par « était ».")]},
+pluriel:{i:"Former le pluriel d’un nom paraît simple, mais le français connaît de nombreuses règles et exceptions. Les connaître évite beaucoup d’erreurs d’orthographe.",c:"Règle générale : on ajoute -s. Les noms en -s, -x, -z ne changent pas ; -al donne -aux ; -eau, -eu, -au prennent -x ; -ou prend -s, sauf sept exceptions en -x.",q:[Cp("Quel est le pluriel de « un pays » ?",["des pays","pays"],"Les noms en -s sont invariables."),Qz("Pluriel de « un bateau » :",["bateaus","bateaux","batos","bateau"],1,"Les noms en -eau prennent un x."),V("Le pluriel de « festival » est « festivaux ».",0,"Faux : « festivals », exception à la règle -al → -aux."),Pr("Un cheval, des ___.",["chevaux"],"Les noms en -al font -aux.")]},
+lexique:{i:"Le vocabulaire fait la richesse d’une langue. Maîtriser les relations entre les mots permet de s’exprimer avec précision et d’éviter les répétitions.",c:"Les synonymes ont des sens proches, les antonymes des sens contraires, les paronymes des formes proches mais des sens différents. Le contexte et le registre guident toujours le choix du mot.",q:[Cp("Comment appelle-t-on deux mots de sens contraires ?",["antonymes","des antonymes"],"Ce sont des antonymes."),Qz("« Éminent » et « imminent » sont…",["Synonymes","Antonymes","Paronymes","Homonymes"],2,"Formes proches, sens différents : ce sont des paronymes."),V("Deux synonymes sont toujours interchangeables.",0,"Faux : le registre et le contexte peuvent les distinguer."),Pr("Un antonyme d’« avare » est : ___",["généreux","prodigue"],"Avare s’oppose à généreux ou prodigue.")]},
+argu:{i:"Argumenter, c’est défendre une idée pour convaincre. À l’écrit, un paragraphe argumentatif suit un enchaînement logique qui rend le raisonnement clair et solide.",c:"Un bon paragraphe pose une thèse, avance un argument, l’illustre par un exemple, puis conclut. Les connecteurs logiques assurent la progression du texte.",q:[Cp("Quel élément illustre un argument par un fait précis ?",["l’exemple","exemple","un exemple"],"L’exemple rend l’argument concret."),Qz("Quel connecteur exprime la conséquence ?",["Pourtant","Donc","Mais","Or"],1,"« Donc » introduit une conséquence."),V("La thèse est l’idée que l’on défend.",1,"Vrai : c’est la position soutenue par l’auteur."),Pr("Lire est utile. ___, cela enrichit le vocabulaire. (connecteur d’addition)",["de plus","en outre","par ailleurs"],"Ces connecteurs ajoutent un argument.")]},
+saussure:{i:"Comment un mot signifie-t-il ? Ferdinand de Saussure, fondateur de la linguistique moderne, répond avec la notion de signe linguistique, qui fonde encore l’étude du langage.",c:"Le signe unit un signifiant (forme sonore) et un signifié (concept) par un lien arbitraire. Saussure distingue aussi la langue, système social, et la parole, usage individuel.",q:[Cp("Comment appelle-t-on la face sonore du signe ?",["signifiant","le signifiant"],"Le signifiant est l’image acoustique."),Qz("Le lien entre signifiant et signifié est…",["Naturel","Arbitraire","Nécessaire","Imitatif"],1,"Aucun lien naturel : il est arbitraire."),V("La parole est le système social partagé par tous.",0,"Faux : c’est la langue ; la parole est l’usage individuel."),Pr("Le concept évoqué par un signe est appelé le ___.",["signifié","le signifié"],"Signe = signifiant + signifié.")]}
+};
+const LG=[["Phonétique","Étude des sons de la parole : production, transmission, perception.","Le son [ʃ] dans « chat »."],["Phonologie","Étude des sons comme unités distinctives : les phonèmes.","/p/ et /b/ opposent « pas » et « bas »."],["Morphologie","Structure interne des mots : radicaux, préfixes, suffixes, flexions.","« in-désir-able » : préfixe + radical + suffixe."],["Syntaxe","Organisation des mots en groupes et en phrases ; fonctions.","Sujet + verbe + COD."],["Sémantique","Sens des mots et des énoncés : polysémie, synonymie, champs lexicaux.","« Souris » : animal ou périphérique."],["Pragmatique","Langage en situation : actes de langage, implicites, intentions.","« Il fait froid ici » peut demander de fermer la fenêtre."],["Sémiotique","Science des signes et de leurs systèmes (langue, image, gestes).","Un feu rouge signifie « arrêt »."],["Analyse du discours","Textes et énoncés dans leur contexte : énonciation, genres, argumentation.","Comparer un discours politique et un article de presse."]];
+const EX=[["gram","qcm","QCM de grammaire"],["conj","qcm","QCM de conjugaison"],["orth","qcm","QCM d’orthographe"],["voc","qcm","QCM de vocabulaire"],["exp","qcm","QCM d’expression écrite"],["ling","qcm","QCM de linguistique"],["conj","trous","Textes à trous : conjugaison"],["orth","trous","Homophones et accords"],["gram","tr","Transformation de phrases"],["orth","dic","Dictées"]].map(([d,k,t])=>({d,k,t,g:()=>shuf(ALL.filter(x=>x.d==d&&x.k==k))}));
+const TS=[["Test général","10 questions tirées de tous les domaines.",()=>shuf(ALL.filter(x=>x.k!="dic")).slice(0,10)],["Grammaire, conjugaison, orthographe","12 questions mêlant QCM et textes à trous.",()=>shuf(ALL.filter(x=>x.k!="dic"&&"gram conj orth".includes(x.d))).slice(0,12)],["Linguistique et vocabulaire","8 questions sur les sciences du langage et le lexique.",()=>shuf(ALL.filter(x=>x.k=="qcm"&&(x.d=="ling"||x.d=="voc"))).slice(0,8)]];
+const ch=d=>`<span class="tag">${D[d]}</span>`;
+const cc=c=>`<button class="card" data-c="${c.id}"><span class="ic">${I[c.d]}</span>${ch(c.d)}<h3>${c.t}</h3><p class="mu">${c.niv} · ${c.min} min</p></button>`;
+const ec=(s,i)=>`<button class="card" data-x="${i}">${ch(s.d)}<h3>${s.t}</h3><p class="mu">${s.g().length} questions · correction expliquée</p></button>`;
+let filt="";
+const go=p=>{location.hash=="#"+p?route():location.hash=p};
+const W=h=>`<div class="wrap pg">${h}</div>`;
+const norm=s=>s.toLowerCase().replace(/[’‘]/g,"'").replace(/œ/g,"oe").replace(/\s+/g," ").replace(/[.!?]+$/,"").trim();
+const tk=s=>norm(s).split(/[\s,.;:!?«»]+/).filter(Boolean);
+const P={
+accueil(){M.innerHTML=`<section class="hero"><div class="wrap"><h1>Apprenez le français,<br><span>simplement et sérieusement.</span></h1><p>Cours clairs, exercices interactifs et évaluations corrigées pour maîtriser la grammaire, l’orthographe et les sciences du langage. Gratuit, sans compte.</p><p><a class="btn gold" href="#cours">Commencer les cours</a> <a class="btn" href="#exercices">Faire un exercice</a></p><div class="stats"><div><b>${C.length}</b>cours</div><div><b>${EX.length}</b>séries d’exercices</div><div><b>${ALL.length}</b>questions corrigées</div></div></div></section>
+<div class="wrap"><section class="s"><h2>Domaines d’apprentissage</h2><div class="grid">${Object.keys(D).map(d=>`<button class="card" data-f="${d}"><span class="ic">${I[d]}</span><h3 style="display:inline">${D[d]}</h3><p class="mu">${C.filter(c=>c.d==d).length} cours · ${ALL.filter(x=>x.d==d).length} questions</p></button>`).join("")}<button class="card" data-g="exercices"><span class="ic">✓</span><h3 style="display:inline">Exercices et évaluations</h3><p class="mu">Activités interactives pour chaque domaine</p></button></div></section>
+<section class="s"><h2>Cours populaires</h2><div class="grid">${C.slice(0,4).map(cc).join("")}</div></section>
+<section class="s"><h2>Derniers exercices</h2><div class="grid">${EX.slice(-4).map((s,i)=>ec(s,EX.length-4+i)).join("")}</div></section></div>`},
+cours(){M.innerHTML=W(`<h1>Cours</h1><p class="mu">Choisissez un domaine puis un cours.</p><div class="chips" role="group" aria-label="Filtrer par domaine"><button class="chip" aria-pressed="${!filt}" data-f="">Tous</button>${Object.keys(D).map(d=>`<button class="chip" aria-pressed="${filt==d}" data-f="${d}">${D[d]}</button>`).join("")}</div><div class="grid">${C.filter(c=>!filt||c.d==filt).map(cc).join("")}</div>`)},
+exercices(){M.innerHTML=W(`<h1>Exercices</h1><p class="mu">QCM, textes à trous, transformations et dictées. La correction est immédiate et expliquée.</p><div class="grid">${EX.map(ec).join("")}</div>`)},
+evaluations(){M.innerHTML=W(`<h1>Évaluations</h1><p class="mu">Des tests aléatoires, notés sur 20. Chaque tentative propose de nouvelles questions.</p><div class="grid">${TS.map((t,i)=>`<button class="card" data-t="${i}"><h3>${t[0]}</h3><p class="mu">${t[1]}</p></button>`).join("")}</div>`)},
+linguistique(){M.innerHTML=W(`<h1>Linguistique</h1><p>Les sciences du langage étudient la langue à plusieurs niveaux, du son au discours.</p>${LG.map(l=>`<details><summary>${l[0]}</summary><p>${l[1]}</p><p class="ex" style="margin:0"><i>Exemple :</i> ${l[2]}</p></details>`).join("")}<p style="margin-top:20px"><button class="btn" data-c="saussure">Lire le cours sur Saussure</button> <button class="btn gold" data-x="5">QCM de linguistique</button></p>`)},
+apropos(){M.innerHTML=W(`<div class="lesson"><h1>À propos</h1><p><b>ÉDUCATION NOUVELLE</b> est une plateforme gratuite consacrée à la langue française et aux sciences du langage.</p><h3>Notre méthode</h3><ul><li>Des cours courts, structurés, avec exemples.</li><li>Des exercices corrigés automatiquement, chaque erreur étant expliquée.</li><li>Un accès libre : aucun compte nécessaire.</li></ul><h3>Prochainement</h3><p>Un espace membre (comptes, suivi de la progression, historique des résultats) sera ajouté dans une prochaine version.</p></div>`)}
+};
+function lesson(id){const c=C.find(x=>x.id==id),l=LX[id];M.innerHTML=W(`<div class="lesson"><button class="btn ghost" data-g="cours">← Tous les cours</button><p>${ch(c.d)}</p><h1>${c.t}</h1><p class="mu">${c.niv} · ${c.min} min</p><h2>1. Introduction</h2><p>${l.i}</p><h2>2. Développement</h2>${c.h}<h2>3. Conclusion</h2><p>${l.c}</p><h2>4. Exercices d’application</h2><div id="ex"></div><h2>5. Correction des exercices</h2><p class="mu">Cliquez sur « Corriger » : chaque réponse s’affiche avec sa justification et l’explication des erreurs éventuelles.</p></div>`);runner("",()=>l.q,"cours",$("#ex"));scrollTo(0,0)}
+function say(t,b){if(!("speechSynthesis" in window)){b.textContent="Synthèse vocale indisponible";return}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang="fr-FR";u.rate=.8;speechSynthesis.speak(u)}
+function runner(title,gen,back,el){
+const it=gen();let h=el?"":`<button class="btn ghost" data-g="${back}">← Retour</button><h1>${title}</h1>`;
+it.forEach((q,n)=>{h+=`<article class="q" id="q${n}"><p class="qn">${q.l||"Question"} ${n+1} / ${it.length}</p>`;
+if(q.k=="qcm")h+=`<p>${q.q}</p>`+shuf(q.o.map((x,i)=>[x,i])).map(([x,i])=>`<label class="opt"><input type="radio" name="r${n}" value="${i}"> ${x}</label>`).join("");
+else if(q.k=="vf")h+=`<p>${q.q}</p><label class="opt"><input type="radio" name="r${n}" value="1"> Vrai</label><label class="opt"><input type="radio" name="r${n}" value="0"> Faux</label>`;
+else if(q.k=="trous")h+=`<p>${q.t.replace("___",`<input class="fill" aria-label="Réponse ${n+1}" autocomplete="off" autocapitalize="off" spellcheck="false">`)}</p>`;
+else if(q.k=="tr")h+=`<p>${q.q}</p><input class="wide" aria-label="Réponse ${n+1}" autocomplete="off" autocapitalize="off" spellcheck="false">`;
+else h+=`<p>Écoutez la phrase, puis écrivez-la.</p><p><button class="btn ghost" data-say="${n}">🔊 Écouter</button></p><textarea rows="2" aria-label="Dictée ${n+1}" spellcheck="false"></textarea>`;
+h+=`<div class="fb" aria-live="polite"></div></article>`});
+h+=`<div class="bar"><button class="btn" id="chk">Corriger</button></div><div id="res"></div>`;if(el)el.innerHTML=h;else{M.innerHTML=W(h);scrollTo(0,0)}
+M.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>say(it[+b.dataset.say].t,b));
+$("#chk").onclick=e=>{let tot=0;
+it.forEach((q,n)=>{const a=$("#q"+n);let s=0,ans;
+if(q.k=="qcm"||q.k=="vf"){const c=a.querySelector("input:checked");s=c&&+c.value==q.a?1:0;ans=q.k=="vf"?(q.a?"Vrai":"Faux"):q.o[q.a]}
+else if(q.k=="dic"){const g=tk(a.querySelector("textarea").value),w=tk(q.t);s=Math.round(w.filter((x,i)=>g[i]==x).length/w.length*100)/100;ans=q.t}
+else{const v=a.querySelector("input").value;s=q.a.some(x=>norm(x)==norm(v))?1:0;ans=q.a[0]}
+tot+=s;a.querySelector(".fb").innerHTML=`<b class="${s==1?"ok":"ko"}">${s==1?"✓ Correct":s>0?"≈ Partiel ("+Math.round(s*100)+" %)":"✗ À revoir"}</b> Réponse : <i>${ans}</i>. ${q.e}`;
+a.querySelectorAll("input,textarea").forEach(i=>i.disabled=true)});
+e.target.disabled=true;const n=Math.round(tot/it.length*200)/10,m=n>=16?"Excellent travail !":n>=12?"Très bien, continuez !":n>=10?"Correct : à consolider.":"À retravailler : relisez les cours associés.";
+$("#res").innerHTML=`<div class="res"><div class="sc">${n} / 20</div><p>${m}</p><button class="btn" id="again">Recommencer</button> <button class="btn ghost" data-g="${back}">Retour</button></div>`;
+$("#again").onclick=()=>runner(title,gen,back,el);$("#res").scrollIntoView({behavior:"smooth"})}}
+const T0={accueil:"Accueil",cours:"Cours",exercices:"Exercices",evaluations:"Évaluations",linguistique:"Linguistique",apropos:"À propos"};
+function route(){const k=location.hash.slice(1);const p=P[k]?k:"accueil";P[p]();document.title=(p=="accueil"?"":T0[p]+" — ")+"ÉDUCATION NOUVELLE";
+document.querySelectorAll("nav a").forEach(a=>a.getAttribute("href")=="#"+p?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+$("#nv").classList.remove("open");$("#bg").setAttribute("aria-expanded","false");scrollTo(0,0)}
+M.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset;
+if(d.c)lesson(d.c);else if(d.x)runner(EX[+d.x].t,EX[+d.x].g,"exercices");else if(d.xd){const i=EX.findIndex(s=>s.d==d.xd);runner(EX[i].t,EX[i].g,"exercices")}
+else if(d.t)runner(TS[+d.t][0],TS[+d.t][2],"evaluations");else if(d.f!==undefined){filt=d.f;go("cours")}else if(d.g)go(d.g)});
+$("#bg").onclick=()=>{const o=$("#nv").classList.toggle("open");$("#bg").setAttribute("aria-expanded",o)};
+addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
